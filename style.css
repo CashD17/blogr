@@ -1,0 +1,193 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(100deg, white, rgb(192, 192, 192));
+    font-family: "DM Sans", sans-serif;
+}
+
+.topbox {
+    height: 700px;
+    width: 100%;
+    background-color: rgb(253, 94, 94);
+    background-image: url(images/bg-pattern-intro-desktop.svg);
+    background-size: 3500px;
+    background-position: 3000px;
+    border-radius: 0 0 0 100px;
+}
+
+.top1 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.left1 {
+    margin-left: 200px;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    color: white;
+}
+
+.h11 {
+    font-size: 50px;
+
+}
+
+.h31 {
+    margin-top: 25px;
+}
+
+.right1 {
+    margin-right: 250px;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+}
+
+.top2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 150px;
+    color: white;
+}
+
+.h12 {
+    font-size: 60px;
+    padding-bottom: 20px;
+}
+
+.top3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    gap: 20px;
+}
+
+.btn {
+    height: 60px;
+    width: 180px;
+    background-color: white;
+    border-radius: 30px;
+    color: rgb(219, 65, 65);
+    border: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 19px;
+    font-weight: 900;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: rgb(0, 10, 22);
+}
+
+.btn1 {
+    height: 60px;
+    width: 180px;
+    background-color: white;
+    border-radius: 30px;
+    color: rgb(219, 65, 65);
+    border: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 19px;
+    font-weight: 900;
+    transition: 0.2s;
+}
+
+.btn1:hover {
+    background-color: rgb(0, 10, 22);
+}
+
+.btn2 {
+    height: 60px;
+    width: 180px;
+    background-color: rgb(236, 87, 87);
+    border-radius: 30px;
+    border: 4px solid white;
+    color: white; 
+    font-family: "DM Sans", sans-serif;
+    font-size: 19px;
+    font-weight: 900;
+    transition: 0.2s;
+}
+
+.btn2:hover {
+    background-color: white;
+    color: rgb(219, 65, 65);
+}
+
+.h32 {
+    color: white;
+    margin-top: 20px;
+}
+
+.design {
+    margin-top: 100px;
+}
+
+.h1des {
+    display: flex;
+    justify-content: center;
+    font-size: 55px;
+}
+
+.both {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+} 
+
+.txt {
+    width: 550px;
+    margin-top: 250px;
+    margin-left: 400px;
+    font-size: larger;
+    
+}
+
+.txt2 {
+    margin-top: 30px;
+}
+
+.h21 {
+    padding-bottom: 20px;
+}
+
+.phone {
+    margin-top: 50px;
+    height: 400px;
+    width: 100%;
+    background-color: rgb(37, 37, 87);
+    background-image: url(images/bg-pattern-circles.svg);
+    background-repeat: no-repeat;
+    background-position: 10px;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 0 100px 0 100px;
+}
+
+.imgp {
+    margin-top: 30px;
+}
+
+.art {
+    width: 600px;
+    font-size: larger;
+}
+
+.h13 {
+    font-size: 45px;
+    padding-bottom: 20px;
+}
